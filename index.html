@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Curriculum Overview - Product Designer Bootcamp</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Lexend -->
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<div class="px-4 md:px-40 flex justify-center py-5 bg-white dark:bg-background-dark border-b border-solid border-[#f0f2f4] dark:border-gray-800">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap px-4 py-3">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<span class="material-symbols-outlined text-3xl">deployed_code</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">DesignAcademy</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Curriculum</a>
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Mentors</a>
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Pricing</a>
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90">
+<span class="truncate">Enroll Now</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f2f4] dark:bg-gray-800 text-[#111418] dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Login</span>
+</button>
+</div>
+</div>
+</header>
+</div>
+</div>
+<main class="flex-1">
+<!-- Page Heading Section -->
+<div class="px-4 md:px-40 flex justify-center py-12">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex flex-wrap justify-between items-end gap-6 p-4">
+<div class="flex min-w-72 flex-col gap-3">
+<span class="text-primary font-bold text-sm uppercase tracking-widest">Master the Craft</span>
+<p class="text-[#111418] dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Curriculum Overview</p>
+<p class="text-[#617589] dark:text-gray-400 text-lg font-normal leading-normal max-w-2xl">Our outcome-based approach ensures you graduate with a job-ready portfolio and the confidence to lead design projects at top tech companies.</p>
+</div>
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-[#f0f2f4] dark:bg-gray-800 text-[#111418] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] border border-transparent hover:border-primary/50 transition-all">
+<span class="material-symbols-outlined mr-2 text-xl">download</span>
+<span class="truncate">Download Syllabus</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Timeline and Content Grid -->
+<div class="px-4 md:px-40 flex justify-center pb-20">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Side: Visual Timeline -->
+<div class="lg:col-span-5 px-4">
+<div class="sticky top-10">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold mb-8">The Learning Journey</h3>
+<div class="grid grid-cols-[40px_1fr] gap-x-4">
+<!-- Phase 1 -->
+<div class="flex flex-col items-center gap-1 pt-1">
+<div class="text-primary flex items-center justify-center size-10 rounded-full bg-primary/10 border-2 border-primary">
+<span class="material-symbols-outlined text-base font-bold">search</span>
+</div>
+<div class="w-[2px] bg-primary/30 h-16"></div>
+</div>
+<div class="flex flex-1 flex-col pb-10">
+<p class="text-primary text-xs font-bold uppercase tracking-wider mb-1">Phase 01</p>
+<p class="text-[#111418] dark:text-white text-lg font-bold leading-tight mb-2">UX Research</p>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal">Foundational research methods to understand users.</p>
+</div>
+<!-- Phase 2 -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-primary flex items-center justify-center size-10 rounded-full bg-primary/10 border-2 border-primary">
+<span class="material-symbols-outlined text-base font-bold">palette</span>
+</div>
+<div class="w-[2px] bg-primary/30 h-16"></div>
+</div>
+<div class="flex flex-1 flex-col pb-10">
+<p class="text-primary text-xs font-bold uppercase tracking-wider mb-1">Phase 02</p>
+<p class="text-[#111418] dark:text-white text-lg font-bold leading-tight mb-2">UI Design</p>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal">Visual principles and building scalable systems.</p>
+</div>
+<!-- Phase 3 -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-primary flex items-center justify-center size-10 rounded-full bg-primary/10 border-2 border-primary">
+<span class="material-symbols-outlined text-base font-bold">ads_click</span>
+</div>
+<div class="w-[2px] bg-primary/30 h-16"></div>
+</div>
+<div class="flex flex-1 flex-col pb-10">
+<p class="text-primary text-xs font-bold uppercase tracking-wider mb-1">Phase 03</p>
+<p class="text-[#111418] dark:text-white text-lg font-bold leading-tight mb-2">Prototyping</p>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal">Bringing static designs to life with interaction.</p>
+</div>
+<!-- Phase 4 -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-primary flex items-center justify-center size-10 rounded-full bg-primary/10 border-2 border-primary">
+<span class="material-symbols-outlined text-base font-bold">workspace_premium</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<p class="text-primary text-xs font-bold uppercase tracking-wider mb-1">Phase 04</p>
+<p class="text-[#111418] dark:text-white text-lg font-bold leading-tight mb-2">Capstone Project</p>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal">Final end-to-end case study for your portfolio.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side: Detailed Skills Grid -->
+<div class="lg:col-span-7">
+<h2 class="text-[#111418] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-6">Core Skills You'll Master</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4">
+<!-- Skill 1 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbe0e6] dark:border-gray-800 bg-white dark:bg-background-dark/50 p-6 flex-col hover:shadow-lg hover:border-primary/20 transition-all group">
+<div class="text-primary bg-primary/10 size-12 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">group</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111418] dark:text-white text-base font-bold leading-tight">User Interviews</h2>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal leading-normal">Master the art of qualitative data gathering through empathy mapping and behavioral analysis.</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">USER RESEARCH</span>
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">EMPATHY</span>
+</div>
+</div>
+<!-- Skill 2 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbe0e6] dark:border-gray-800 bg-white dark:bg-background-dark/50 p-6 flex-col hover:shadow-lg hover:border-primary/20 transition-all group">
+<div class="text-primary bg-primary/10 size-12 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">grid_view</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111418] dark:text-white text-base font-bold leading-tight">Design Systems</h2>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal leading-normal">Build scalable UI components using Figma variables, auto-layout, and shared libraries.</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">FIGMA</span>
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">UI LIBRARY</span>
+</div>
+</div>
+<!-- Skill 3 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbe0e6] dark:border-gray-800 bg-white dark:bg-background-dark/50 p-6 flex-col hover:shadow-lg hover:border-primary/20 transition-all group">
+<div class="text-primary bg-primary/10 size-12 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">touch_app</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111418] dark:text-white text-base font-bold leading-tight">Interaction Design</h2>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal leading-normal">Learn to create high-fidelity prototypes with micro-animations and advanced flows.</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">ANIMATION</span>
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">PROTOTYPING</span>
+</div>
+</div>
+<!-- Skill 4 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbe0e6] dark:border-gray-800 bg-white dark:bg-background-dark/50 p-6 flex-col hover:shadow-lg hover:border-primary/20 transition-all group">
+<div class="text-primary bg-primary/10 size-12 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">show_chart</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111418] dark:text-white text-base font-bold leading-tight">Case Study Pitch</h2>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal leading-normal">Articulate your design decisions to stakeholders and build a narrative-driven portfolio.</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">SOFT SKILLS</span>
+<span class="px-2 py-1 bg-[#f0f2f4] dark:bg-gray-800 rounded text-[10px] font-bold text-[#617589] dark:text-gray-300">PORTFOLIO</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Image/Promo Section -->
+<div class="px-4 md:px-40 flex justify-center py-10">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="relative overflow-hidden rounded-xl bg-primary/10 p-8 md:p-12 flex flex-col md:flex-row items-center gap-8">
+<div class="flex-1 flex flex-col gap-4">
+<h3 class="text-2xl font-bold">Ready to start your journey?</h3>
+<p class="text-gray-600 dark:text-gray-400">Join a cohort of motivated designers and transform your career in 12 weeks. Our mentors are from Google, Meta, and Airbnb.</p>
+<div class="flex gap-4 mt-2">
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-bold hover:bg-primary/90 transition-all">Secure Your Spot</button>
+<button class="bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-700 px-8 py-3 rounded-lg font-bold hover:bg-gray-50 transition-all">Watch Demo</button>
+</div>
+</div>
+<div class="w-full md:w-1/3 aspect-video md:aspect-square bg-white dark:bg-gray-800 rounded-lg shadow-inner flex items-center justify-center overflow-hidden">
+<img alt="Designer working at a desk with multiple monitors" class="w-full h-full object-cover" data-alt="Professional designer working at modern workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXCixOBEF_zPAuxhxa1xD4TLQFAqFCb7yUiaKrWDz8gTaMmTRSu07EMa5CPaoGlBT8Dmdke4qhGfG7SvUpfuwzDTnUKLhLNZDweRPT7czV1fTwhSqzOflJowlDdacQFLV431M0PDFfLbPffQTyyHfpT9y5DVbuX8v_fvhJCaDH_qE3buCxIqG4hMNM1lduQkDBkqCT5E57EkebzxFDGasZdavMlCimhSozAU2fjPisjwYsgRdCqOH0ChquOaXbIxx2RRNwdGtgLoBH"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="px-4 md:px-40 py-10 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-background-dark">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto text-center md:text-left">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">deployed_code</span>
+<span class="font-bold text-lg">DesignAcademy</span>
+</div>
+<p class="text-sm text-gray-500">© 2024 DesignAcademy Bootcamp. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
